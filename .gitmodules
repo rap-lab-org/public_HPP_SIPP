@@ -1,0 +1,4 @@
+[submodule "PIE"]
+	path = PIE
+	url = https://github.com/eggeek/PIE.git
+	branch = hpp-sipp

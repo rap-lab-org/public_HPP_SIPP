@@ -1,0 +1,23 @@
+[workspace]
+name = "hpp-sipp"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "osx-64"]
+
+[dependencies]
+cmake = ">=3.16"
+ninja = "*"
+cxx-compiler = "*"
+c-compiler = "*"
+libboost-devel = "*"   # PIE
+python = "3.12.*"
+pandas = "*"
+tqdm = "*"
+ffmpeg = "*"           # python/viz.py
+
+[pypi-dependencies]
+skia-python = ">=87.0"
+
+[tasks]
+build = "cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON && cmake --build build"
+build-pie = "cmake -S PIE -B PIE/build -G Ninja -DCMAKE_BUILD_TYPE=Release -DPYTHON=OFF && cmake --build PIE/build"
+test-viz = "python python/test_viz.py"
