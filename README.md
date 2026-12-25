@@ -1,5 +1,7 @@
 # HPP-SIPP
 
+https://github.com/user-attachments/assets/8799e82a-2dee-4678-a648-83ce7c17007a
+
 Code for the paper *Heuristic Search for Hamiltonian Path Problem among Dynamic Obstacles*.
 It contains the planner HPP-SIPP, the baselines MLA\* and LKH-OP, and the scripts to
 generate instances and rerun the experiments.
